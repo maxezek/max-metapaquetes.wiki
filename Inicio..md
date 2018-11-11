@@ -26,6 +26,10 @@ real-time graphics and a C++ and Java-like, object-oriented language, CBOT, whic
 
 **ubuntu-edu-secundary** This package depends on all of the educational software for Secundary grade fully supported by Canonical and the Edubuntu community. Colección de programas educativos seleccionados para niveles de Secundaria.
 
+**openteacher** OpenTeacher is an application that helps you in learning a foreign
+language vocabulary. Just enter some words in your native or foreign
+language, and OpenTeacher will test you. Applicación para el aprendizaje de vocabulario de idiomas.
+
 
 
 
