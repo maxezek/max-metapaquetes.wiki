@@ -37,6 +37,6 @@ language, and OpenTeacher will test you. Applicación para el aprendizaje de voc
 
 **astro-education** This metapackage depends on various applications that can be used to teach astronomy. Metapaquete para la enseñanza de astronomía en cursos de enseñanza superior.
 
-**ubuntu-edu-preschool** This package depends on all of the educational software for Tertiary grade fully supported by Canonical and the Edubuntu community. Colección de programas educativos seleccionados para niveles de Educación post-obligatoria.
+**ubuntu-edu-terciary** This package depends on all of the educational software for Tertiary grade fully supported by Canonical and the Edubuntu community. Colección de programas educativos seleccionados para niveles de Educación post-obligatoria.
 
 
