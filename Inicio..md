@@ -5,6 +5,13 @@
 * FP
 * SUPERIORES
 
+## INFANTIL y PRIMARIA
+
+**junior-education** This package includes a collection of educational programs
+for children. These applications suit children from 2 to 12.
+They will learn the computer mouse and keyboard as
+well as various skills (numbers, letters, logic, etc.).
+
 ## SECUNDARIA
 
 **colobot**  Colobot (Colonize with Bots) is an educational game aiming to teach programming through entertainment. You are playing as an astronaut on a journey with robot helpers to find a planet for colonization. It features 3D
