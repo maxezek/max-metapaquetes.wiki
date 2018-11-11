@@ -1,0 +1,18 @@
+# LISTADO de paquetes interesantes:
+
+* INFANTIL y PRIMARIA
+* SECUNDARIA
+* FP
+* SUPERIORES
+
+## SECUNDARIA
+
+**colobot**  Colobot (Colonize with Bots) is an educational game aiming to teach programming through entertainment. You are playing as an astronaut on a journey with robot helpers to find a planet for colonization. It features 3D
+real-time graphics and a C++ and Java-like, object-oriented language, CBOT, which can be used to program the robots available in the game. Colobot es un juego educativo para la enseñanzad e la programación a través del juego. e juega con el rol de un astronauta en busca de planetas para colonizar mediante robots. Estos robots del juego se deben programar en un lenguaje orientado a objetos.
+
+
+## SUPERIORES
+
+**astro-education** This metapackage depends on various applications that can be used to teach astronomy. Metapaquete para la enseñanza de astronomía en cursos de enseñanza superior.
+
+
